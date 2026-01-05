@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<table style="width:100%; border-collapse:collapse;">
+    <tr>
+        <td style="width:50%; vertical-align:top; padding:8px;">
+            <p><strong>Prefeitura:</strong> DF</p>
+            <p><strong>Número do Lote:</strong> {{ dados.numero_lote }}</p>
+            <p><strong>Endereço:</strong> {{ dados.endereco }}</p>
+        </td>
+        <td style="width:50%; vertical-align:top; padding:8px;">
+            <p><strong>Região Administrativa:</strong> {{ dados.ra }}</p>
+            <p><strong>Norma:</strong> {{ dados.norma }}</p>
+        </td>
+    </tr>
+</table>
+
+{% endblock %}

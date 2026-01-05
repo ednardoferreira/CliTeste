@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<!-- Cabeçalho -->
+<div style="width:100%; border-bottom:2px solid #ccc; padding-bottom:10px; margin-bottom:20px;">
+    <img src="file:///{{ BASE_PATH }}/static/header.png"
+         style="width:100%; height:120px; object-fit:cover;">
+</div>
+
+<div style="display:flex; align-items:center; margin-bottom:20px;">
+    <img src="file:///{{ BASE_PATH }}/static/logo_prefeitura.png"
+         style="height:80px; margin-right:20px;">
+    <h2>Relatório de Lote Urbano</h2>
+</div>
+
+<!-- Duas colunas -->
+<table style="width:100%; border-collapse:collapse;">
+    <tr>
+        <td style="width:50%; vertical-align:top; padding:8px;">
+            <p><strong>Prefeitura:</strong> DF</p>
+            <p><strong>Número do Lote:</strong> {{ numero_lote }}</p>
+            <p><strong>Endereço:</strong> {{ endereco }}</p>
+            <p><strong>Norma:</strong> {{ norma }}</p>
+        </td>
+
+        <td style="width:50%; vertical-align:top; padding:8px;">
+            <p><strong>Longitude:</strong> {{ coordenada_x }}</p>
+            <p><strong>Latitude:</strong> {{ coordenada_y }}</p>
+            <p><strong>Região Administrativa:</strong> {{ ra }}</p>
+        </td>
+    </tr>
+</table>
+
+{% endblock %}

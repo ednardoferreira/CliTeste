@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<h2>Relatório de Lote Urbano</h2>
+
+<div class="grid">
+  <div>
+    <p><strong>Número do lote:</strong> {{ numero_lote }}</p>
+    <p><strong>Endereço:</strong> {{ endereco }}</p>
+
+    {% if norma %}
+      <p><strong>Norma:</strong> {{ norma }}</p>
+    {% endif %}
+
+    {% if ra %}
+      <p><strong>RA:</strong> {{ ra }}</p>
+    {% endif %}
+  </div>
+
+  <div>
+    {% if mapa_png %}
+      <img
+        src="data:image/png;base64,{{ mapa_png }}"
+        style="width:100%; border:1px solid #ccc;"
+      >
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,12 @@
+relatorios:
+   fortaleza_lote_basico:
+      template: fortaleza_lote_basico.html
+      repository: lote_repository
+      class: LoteRepository
+      method: buscar_fortaleza_lote_basico
+
+   fortaleza_lote_cheio:
+      template: fortaleza_lote_cheio.html
+      repository: lote_repository
+      class: LoteRepository
+      method: buscar_fortaleza_lote_cheio

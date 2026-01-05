@@ -1,0 +1,38 @@
+relatorios:
+  lote_simples:
+    descricao: "Relatório simples do lote"
+    template: df_lote_simples.html
+    repository: lote_repository
+    class: LoteRepository
+    method: buscar_por_id
+    parametros:
+      - nome: numero_lote
+        tipo: int
+        obrigatorio: true
+    imagens:
+      logo_prefeitura: "static/logo_prefeitura.png"
+      header: "static/header.png"
+
+  lote_mapa:
+    descricao: "Relatório do lote com mapa"
+    template: df_lote_mapa.html
+    repository: lote_repository
+    class: LoteRepository
+    method: buscar_por_id
+    parametros:
+      - nome: numero_lote
+        tipo: int
+        obrigatorio: true
+    gera_mapa: true
+    mapa:
+      margem_metros: 25
+      zoom_max: 17
+      largura: 6
+      altura: 6
+      dpi: 300
+      mostrar_escala: true
+      mostrar_norte: true
+    imagens:
+      logo_prefeitura: "static/logo_prefeitura.png"
+      header: "static/header.png"
+
